@@ -3,11 +3,11 @@
   "rewrites": [
      {
       "source": "/",
-      "destination": "https://huggingface.co/spaces/PyVisiontech/BurnScan/"
+      "destination": "https://pyvisiontech-burnscan.hf.space/"
     },
     {
       "source": "/:path*",
-      "destination": "https://huggingface.co/spaces/PyVisiontech/BurnScan/:path*"
+      "destination": "https://pyvisiontech-burnscan.hf.space/:path*"
     }
   ]
 }
